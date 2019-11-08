@@ -1,1 +1,1 @@
-**THC, Tight Home Control** - See _[THC index register](https://github.com/Drolla/thc_v1/wiki/THC-Index)_ - THC repository on _[github.com/Drolla/thc](https://github.com/Drolla/thc_v1)_
+**THC, Tight Home Control** - See _[THC index register](https://github.com/Drolla/thc_v1/wiki/THC-Index)_ - THC repository on _[github.com/Drolla/thc_v1](https://github.com/Drolla/thc_v1)_
